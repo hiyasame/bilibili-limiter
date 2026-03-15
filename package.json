@@ -1,0 +1,16 @@
+{
+  "name": "bilibili-limiter",
+  "version": "1.0.0",
+  "main": "bilibili-limiter.user.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "chrome-devtools-mcp": "^0.20.0",
+    "chrome-remote-interface": "^0.34.0"
+  }
+}
